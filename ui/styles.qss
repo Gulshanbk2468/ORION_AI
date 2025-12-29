@@ -1,0 +1,29 @@
+QWidget {
+    background-color: #0b0f1a;
+    color: #00eaff;
+    font-family: Consolas;
+}
+
+QLabel {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QTextEdit {
+    background-color: #05080f;
+    border: 1px solid #00eaff;
+    padding: 8px;
+}
+
+QLineEdit {
+    background-color: #05080f;
+    border: 1px solid #00eaff;
+    padding: 6px;
+}
+
+QPushButton {
+    background-color: #00eaff;
+    color: black;
+    font-weight: bold;
+    padding: 8px;
+}
